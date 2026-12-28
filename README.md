@@ -1,78 +1,22 @@
-# 🚀 Enterprise B2B Automation Suite (Self-Hosted)
-[![GitHub release](https://img.shields.io/badge/release-v8.2-blue.svg)](#)
-Replace 300+ EUR/month SaaS subscriptions with self-hosted Python FastAPI microservices and 1-click importable n8n workflows.
+# Runbook Lab
 
-## 📦 Production-Ready Engines (Gumroad)
-### AI & Identity Pack (3 kits)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/ai-identity-pack/SECOPS25)**
+Microsoft 365 security for admins: what changes, whether you are affected, and what to do about it.
 
----
+**Website: [runbooklabhq.com](https://runbooklabhq.com/)**
 
-### Microsoft 365 Hardening Library (7 kits)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/m365-hardening-library/SECOPS25)**
+## What you find there
 
----
+- **[News](https://runbooklabhq.com/news/)**: short briefs and weekly roundups on Microsoft 365, Entra, Defender, Purview, Intune, Windows and AI security. Items say who acts, what to do and how to check, with the date where there is one and a link to the source.
+- **[Deadlines](https://runbooklabhq.com/guides/deadlines/)**: dated Microsoft 365 security changes in one table, with a calendar you can subscribe to.
+- **[Am I affected? Mandatory MFA and break-glass accounts](https://runbooklabhq.com/guides/break-glass-mandatory-mfa-am-i-affected/)**: scope, a read-only check and the steps in order.
+- **[Guides](https://runbooklabhq.com/guides/)**: step-by-step checklists for Microsoft 365 admins.
+- **[Hardening kits](https://runbooklabhq.com/kits/)**: controls with steps, how to verify and read-only checks where one exists, plus a Jira plan and an Excel plan.
 
-### Privileged Access and PIM Kit: Top 5 (free)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/privileged-access-pim-top5/SECOPS25)**
+## About this repository
 
----
+It holds the source of the website. `site-source.zip` is unpacked and built with MkDocs by the workflow in `.github/workflows`, then published with GitHub Pages. The other files in the root are older and are not used to build it.
 
-### Exchange Online Protection Kit: Complete (20 controls)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/exchange-online-protection-kit/SECOPS25)**
+- How we check facts: [method](https://runbooklabhq.com/about/method/)
+- What we got wrong and fixed: [corrections](https://runbooklabhq.com/about/corrections/)
 
----
-
-### Exchange Online Protection Kit: Top 5 (free)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/exchange-online-protection-top5/SECOPS25)**
-
----
-
-### Entra Conditional Access Baseline Kit: Complete (20 controls)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/entra-conditional-access-kit/SECOPS25)**
-
----
-
-### Entra Conditional Access Baseline Kit: Top 5 (free)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/entra-conditional-access-top5/SECOPS25)**
-
----
-
-### Defender for Endpoint and ASR Kit: Complete (15 controls)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/defender-asr-kit/SECOPS25)**
-
----
-
-### Defender for Endpoint and ASR Kit: Top 5 (free)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/defender-asr-top5/SECOPS25)**
-
----
-
-### M365 AI Agent Hardening Kit: Complete (20 controls)
-> Eliminate 80% of SOC alert fatigue. Ingests SIEM/WAF webhooks, scores SQLi/LFI payloads, and triggers instant WAF block actions.
-**[⚡ Download Blueprint (25 EUR)](https://runbooklab.gumroad.com/l/ai-agent-hardening-kit/SECOPS25)**
-
----
-
-## 🛍️ AI Skills & Prompts (Etsy Exclusives)
-### Claude Skills Bundle for Product Launch
-> 8 tested SKILL.md files for Claude Code and Cowork: positioning, landing page copy, pricing page, launch plan, Product Hunt kit, community posts, launch emails and launch review.
-**[🛍️ View on Etsy](https://www.etsy.com/listing/4597283831/claude-skills-bundle-for-product-launch)**
-
----
-
-### Claude Skills Bundle for Freelancers
-> 10 tested SKILL.md files for Claude Code and Cowork that write proposals, price projects, review contracts, guard scope and chase unpaid invoices.
-**[🛍️ View on Etsy](https://www.etsy.com/listing/4597264171/claude-code-skills-bundle-for)**
-
----
-
+Runbook Lab is independent and is not affiliated with Microsoft.
